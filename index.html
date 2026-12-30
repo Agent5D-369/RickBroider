@@ -18,7 +18,7 @@
   <meta name="twitter:title" content="Rick Broider | Regenerative AI + Regenerative Systems" />
   <meta name="twitter:description" content="A different story about AI: not how to extract more, but how to build intelligence that increases human agency, capacity, resilience, and life." />
   <meta name="twitter:image" content="https://rickbroider.com/assets/hero-atf-target.png" />
-  <link rel="stylesheet" href="styles.css?v=20261230-signature2" />
+  <link rel="stylesheet" href="styles.css?v=20261230-team" />
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -211,6 +211,12 @@
           <span>Explore the founding pilot <b aria-hidden="true">→</b></span>
         </a>
       </div>
+      <h3 class="cohort-options-heading">Work with your team</h3>
+      <a class="door-card team-offer" href="team-ai-setup/" data-track="team_ai_setup_home">
+        <h4>Team AI Setup &amp; Training</h4>
+        <p>Set up Claude Team or a local workspace, build shared skills, and train your team live on work they already do.</p>
+        <span>Explore Team AI Setup &amp; Training <b aria-hidden="true">→</b></span>
+      </a>
     </section>
 
     <section class="ai-soul section" id="about">
@@ -278,6 +284,7 @@
           <span>What are you exploring?</span>
           <select name="inquiry_type" required>
             <option value="">Choose one</option>
+            <option value="Team AI Setup &amp; Training">Team AI Setup &amp; Training</option>
             <option value="QuickLaunch Consulting">QuickLaunch Consulting</option>
             <option value="Saberra">Saberra / Regenerative AI</option>
             <option value="Podcast / Speaking">Podcast / Speaking</option>
@@ -298,6 +305,10 @@
 
   <script>
     (() => {
+      const inquiryType = document.querySelector(".contact-form select[name='inquiry_type']");
+      if (inquiryType && !inquiryType.value && new URLSearchParams(window.location.search).get("inquiry") === "team-ai-setup") {
+        inquiryType.value = "Team AI Setup & Training";
+      }
       const send = (name, details = {}) => {
         const eventName = "rickbroider_" + name;
         window.dataLayer = window.dataLayer || [];
