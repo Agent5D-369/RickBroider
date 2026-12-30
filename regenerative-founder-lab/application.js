@@ -7,6 +7,7 @@
 
   const submitLabel = submit.querySelector(".reset-submit-label");
 
+  const idleLabel = submitLabel.textContent;
   const params = new URLSearchParams(location.search);
   for (const key of ["utm_source", "utm_medium", "utm_campaign"]) {
     form.elements[key].value = (params.get(key) || "").slice(0, 120);
@@ -26,6 +27,10 @@
   document.addEventListener("click", (event) => {
     const link = event.target.closest("[data-reset-track]");
     if (link) track(link.dataset.resetTrack);
+    const sessionOption = event.target.closest("[data-session-option]");
+    if (sessionOption && form.elements.session_option) {
+      form.elements.session_option.value = sessionOption.dataset.sessionOption;
+    }
   });
   form.addEventListener("focusin", () => track("application_start"), { once: true });
 
@@ -34,7 +39,7 @@
     if (submit.disabled) return;
     submit.disabled = true;
     submitLabel.textContent = "Sending…";
-    status.textContent = "Sending your application.";
+    status.textContent = "Sending…";
     error.textContent = "";
     try {
       const response = await fetch(form.action, {
@@ -45,8 +50,8 @@
       if (!response.ok) {
         status.textContent = "";
         error.textContent = response.status === 429
-          ? "The application form is busy. Wait a moment and try again."
-          : "Your application could not be submitted. Check your details and try again.";
+          ? "The form is busy. Wait a moment and try again."
+          : "Your submission could not be sent. Check your details and try again.";
         return;
       }
       form.reset();
@@ -59,7 +64,7 @@
       error.textContent = "We couldn’t confirm receipt. Check your connection and try again.";
     } finally {
       submit.disabled = false;
-      submitLabel.textContent = "Send my application";
+      submitLabel.textContent = idleLabel;
     }
   });
 })();

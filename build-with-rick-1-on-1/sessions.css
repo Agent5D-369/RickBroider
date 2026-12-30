@@ -1,0 +1,16 @@
+.sessions .reset-hero h1 { font-size: clamp(3.1rem, 5.25vw, 5.2rem); }
+.sessions-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 2rem);
+  margin-top: 1.6rem;
+}
+.sessions-options article { display: grid; align-content: start; grid-template-rows: auto auto 1fr auto; gap: .65rem; }
+.sessions-options article p { margin: 0; }
+.sessions-options article .sessions-price { color: var(--reset-forest); font-size: 1.18rem; font-weight: 720; }
+.sessions-price span { font-size: .95rem; font-weight: 500; }
+.sessions-options .reset-button { margin-top: .45rem; }
+@media (max-width: 760px) {
+  .sessions .reset-hero h1 { font-size: clamp(3rem, 9.5vw, 4.5rem); }
+  .sessions-options { grid-template-columns: minmax(0, 1fr); }
+}

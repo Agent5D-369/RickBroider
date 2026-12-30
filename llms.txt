@@ -40,6 +40,11 @@ https://rickbroider.com/regenerative-founder-lab/
 A four-week founding pilot for early-stage and exited founders to choose one problem, build a first version with AI, and test it with a real user:
 https://rickbroider.com/build-with-rick/
 
+## Build With Rick 1:1
+
+Live working sessions with Rick Broider for a workflow, prototype, or technical decision. A 90-minute session is $450 USD. Four 90-minute sessions are $1,600 USD:
+https://rickbroider.com/build-with-rick-1-on-1/
+
 ## Regenerative AI Position
 
 https://rickbroider.com/regenerative-ai/
