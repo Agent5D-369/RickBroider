@@ -48,8 +48,8 @@
 }
   </script>
   <link rel="preload" href="../regenerative-founder-lab/instrument-serif.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="../regenerative-founder-lab/reset.css?v=3" />
-  <script src="../regenerative-founder-lab/application.js?v=5" defer></script>
+  <link rel="stylesheet" href="../regenerative-founder-lab/reset.css?v=4" />
+  <script src="../regenerative-founder-lab/application.js?v=6" defer></script>
 </head>
 <body class="reset-page">
   <a class="reset-skip" href="#main">Skip to content</a>
@@ -127,10 +127,6 @@
           <form id="reset-application" data-cohort="build_with_rick" action="https://formspree.io/f/xgoqppgd" method="POST" aria-describedby="reset-form-note">
             <input type="hidden" name="_subject" value="Build With Rick application" />
             <input type="hidden" name="inquiry_type" value="Build With Rick application" />
-            <input type="hidden" name="utm_source" />
-            <input type="hidden" name="utm_medium" />
-            <input type="hidden" name="utm_campaign" />
-            <input type="hidden" name="referrer_host" />
             <div hidden><label>Leave this blank<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label></div>
             <div class="reset-form-row">
               <label><span>Full name</span><input name="name" autocomplete="name" maxlength="120" required /></label>
@@ -148,7 +144,8 @@
             <label><span>What market or field do you know well?</span><textarea name="market" rows="2" maxlength="800" required></textarea></label>
             <label><span>Who could try a first version?</span><input name="potential_tester" maxlength="180" placeholder="A role or type of customer is enough" required /></label>
             <label><span>Any ideas you’re considering? (Optional)</span><textarea name="project_ideas" rows="2" maxlength="1500"></textarea></label>
-            <p class="reset-field-note" id="reset-form-note">Rick uses your answers to assess fit and contact you. Leave out confidential details.</p>
+            <p class="reset-field-note" id="reset-form-note">Formspree processes this submission so Rick can respond to your request. Please leave out passwords, financial or health details, and confidential client or employee information. Read the <a href="/privacy/">privacy notice</a>.</p>
+            <label class="contact-permission"><input type="checkbox" name="contact_permission" value="yes" required /><span>I agree to be contacted about this request.</span></label>
             <button class="reset-button" type="submit"><span class="reset-submit-label">Send my application</span></button>
             <p class="reset-form-status sr-only" role="status"></p>
             <p class="reset-form-error" role="alert"></p>
@@ -167,7 +164,7 @@
     </aside>
   </main>
   <footer class="reset-footer">
-    <div class="reset-wrap"><p>Build With Rick</p><div><a href="../build-with-rick-1-on-1/">Build With Rick 1:1</a><a href="../regenerative-founder-lab/">21-Day Founder Reset</a></div></div>
+    <div class="reset-wrap"><p>Build With Rick</p><div><a href="../build-with-rick-1-on-1/">Build With Rick 1:1</a><a href="../regenerative-founder-lab/">21-Day Founder Reset</a> <a href="/privacy/">Privacy &amp; cookies</a><a href="/terms/">Website &amp; service terms</a><a href="/?inquiry=privacy#contact">Data requests</a></div></div>
   </footer>
 </body>
 </html>

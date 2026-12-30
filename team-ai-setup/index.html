@@ -39,8 +39,8 @@
 }
   </script>
   <link rel="preload" href="../regenerative-founder-lab/instrument-serif.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="../regenerative-founder-lab/reset.css?v=3" />
-  <script src="../regenerative-founder-lab/application.js?v=5" defer></script>
+  <link rel="stylesheet" href="../regenerative-founder-lab/reset.css?v=4" />
+  <script src="../regenerative-founder-lab/application.js?v=6" defer></script>
 </head>
 <body class="reset-page">
   <a class="reset-skip" href="#main">Skip to content</a>
@@ -109,10 +109,6 @@
           <form id="reset-application" data-cohort="team_ai_setup" action="https://formspree.io/f/xgoqppgd" method="POST" aria-describedby="reset-form-note">
             <input type="hidden" name="_subject" value="Team AI Setup &amp; Training inquiry" />
             <input type="hidden" name="inquiry_type" value="Team AI Setup &amp; Training" />
-            <input type="hidden" name="utm_source" />
-            <input type="hidden" name="utm_medium" />
-            <input type="hidden" name="utm_campaign" />
-            <input type="hidden" name="referrer_host" />
             <div hidden><label>Leave this blank<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label></div>
             <div class="reset-form-row">
               <label><span>Full name</span><input name="name" autocomplete="name" maxlength="120" required /></label>
@@ -127,7 +123,8 @@
             </label>
             <label><span>Which handoff would you fix?</span><textarea name="workflow" rows="3" maxlength="1200" required></textarea></label>
             <label><span>AI tools you already use (optional)</span><input name="current_ai_tools" maxlength="180" /></label>
-            <p class="reset-field-note" id="reset-form-note">Leave out confidential client and employee details. Rick uses these answers to assess fit and contact you.</p>
+            <p class="reset-field-note" id="reset-form-note">Formspree processes this submission so Rick can respond to your request. Please leave out passwords, financial or health details, and confidential client or employee information. Read the <a href="/privacy/">privacy notice</a>.</p>
+            <label class="contact-permission"><input type="checkbox" name="contact_permission" value="yes" required /><span>I agree to be contacted about this request.</span></label>
             <button class="reset-button" type="submit"><span class="reset-submit-label">Request a fit call</span></button>
             <p class="reset-form-status sr-only" role="status"></p>
             <p class="reset-form-error" role="alert"></p>
@@ -148,7 +145,7 @@
   <footer class="reset-footer">
     <div class="reset-wrap">
       <p>Rick Broider</p>
-      <div><a href="../#cohorts">Ways to work together</a><a href="https://saberra.com/">Saberra</a></div>
+      <div><a href="../#cohorts">Ways to work together</a><a href="https://saberra.com/">Saberra</a> <a href="/privacy/">Privacy &amp; cookies</a><a href="/terms/">Website &amp; service terms</a><a href="/?inquiry=privacy#contact">Data requests</a></div>
     </div>
   </footer>
 </body>

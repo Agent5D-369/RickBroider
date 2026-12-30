@@ -55,9 +55,9 @@
 }
   </script>
   <link rel="preload" href="../regenerative-founder-lab/instrument-serif.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="../regenerative-founder-lab/reset.css?v=3" />
+  <link rel="stylesheet" href="../regenerative-founder-lab/reset.css?v=4" />
   <link rel="stylesheet" href="sessions.css?v=4" />
-  <script src="../regenerative-founder-lab/application.js?v=5" defer></script>
+  <script src="../regenerative-founder-lab/application.js?v=6" defer></script>
 </head>
 <body class="reset-page sessions">
   <a class="reset-skip" href="#main">Skip to content</a>
@@ -159,7 +159,7 @@
           <a class="reset-button" href="https://buy.stripe.com/4gM4gygRF2iUcPh6FI1sQ01" data-reset-track="pack_click">Buy the four-session pack</a>
         </article>
       </div>
-      <p class="sessions-booking-note">Pay securely through Stripe, then choose your session time. For the pack, start by booking the first session. We’ll schedule the rest together.</p>
+      <p class="sessions-booking-note">Pay securely through Stripe, then choose your session time. For the pack, start by booking the first session. We’ll schedule the rest together. Before paying, <a href="/#contact">contact Rick</a> to confirm cancellation, rescheduling and refund conditions. <a href="/terms/">Service terms</a>.</p>
       <p class="sessions-booking-note"><a class="sessions-inline-link" href="#request">Already paid for one session?</a> Ask me to apply your $450 credit before you buy the pack for the same project.</p>
     </section>
 
@@ -174,10 +174,6 @@
           <form id="reset-application" data-cohort="build_with_rick_1_on_1" action="https://formspree.io/f/xgoqppgd" method="POST" aria-describedby="reset-form-note">
             <input type="hidden" name="_subject" value="Build With Rick 1:1 request" />
             <input type="hidden" name="inquiry_type" value="Build With Rick 1:1 request" />
-            <input type="hidden" name="utm_source" />
-            <input type="hidden" name="utm_medium" />
-            <input type="hidden" name="utm_campaign" />
-            <input type="hidden" name="referrer_host" />
             <div hidden><label>Leave this blank<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label></div>
             <label><span>Choose an option</span>
               <select name="session_option" required>
@@ -192,7 +188,8 @@
             </div>
             <label><span>What would you like to work on?</span><textarea name="project" rows="3" maxlength="1500" required></textarea></label>
             <label><span>Preferred days, times, and time zone (optional)</span><input name="availability" maxlength="180" /></label>
-            <p class="reset-field-note" id="reset-form-note">Rick uses these details to reply and arrange your session. Leave out confidential information.</p>
+            <p class="reset-field-note" id="reset-form-note">Formspree processes this submission so Rick can respond to your request. Please leave out passwords, financial or health details, and confidential client or employee information. Read the <a href="/privacy/">privacy notice</a>.</p>
+            <label class="contact-permission"><input type="checkbox" name="contact_permission" value="yes" required /><span>I agree to be contacted about this request.</span></label>
             <button class="reset-button" type="submit"><span class="reset-submit-label">Send my note</span></button>
             <p class="reset-form-status sr-only" role="status"></p>
             <p class="reset-form-error" role="alert"></p>
@@ -206,7 +203,7 @@
     </section>
   </main>
   <footer class="reset-footer">
-    <div class="reset-wrap"><p>Build With Rick 1:1</p><div><a href="../#cohorts">Cohorts &amp; 1:1</a><a href="../build-with-rick/">Build With Rick cohort</a></div></div>
+    <div class="reset-wrap"><p>Build With Rick 1:1</p><div><a href="../#cohorts">Cohorts &amp; 1:1</a><a href="../build-with-rick/">Build With Rick cohort</a> <a href="/privacy/">Privacy &amp; cookies</a><a href="/terms/">Website &amp; service terms</a><a href="/?inquiry=privacy#contact">Data requests</a></div></div>
   </footer>
 </body>
 </html>

@@ -48,8 +48,8 @@
 }
   </script>
   <link rel="preload" href="instrument-serif.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="reset.css?v=3" />
-  <script src="application.js?v=5" defer></script>
+  <link rel="stylesheet" href="reset.css?v=4" />
+  <script src="application.js?v=6" defer></script>
 </head>
 <body class="reset-page">
   <a class="reset-skip" href="#main">Skip to content</a>
@@ -151,10 +151,6 @@
           <form id="reset-application" action="https://formspree.io/f/xgoqppgd" method="POST" aria-describedby="reset-form-note">
             <input type="hidden" name="_subject" value="21-Day Founder Reset application" />
             <input type="hidden" name="inquiry_type" value="21-Day Founder Reset application" />
-            <input type="hidden" name="utm_source" />
-            <input type="hidden" name="utm_medium" />
-            <input type="hidden" name="utm_campaign" />
-            <input type="hidden" name="referrer_host" />
             <div hidden><label>Leave this blank<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label></div>
             <div class="reset-form-row">
               <label><span>Full name</span><input name="name" autocomplete="name" maxlength="120" required /></label>
@@ -176,7 +172,8 @@
             <label><span>If you stepped away for seven days, what would stop?</span><textarea name="what_would_stop" rows="3" maxlength="1800" aria-describedby="reset-example" required></textarea></label>
             <p class="reset-field-note" id="reset-example">For example, only you can approve changes to client deadlines.</p>
             <label><span>Who could help own this?</span><input name="team_partner" maxlength="180" placeholder="A role is enough" required /></label>
-            <p class="reset-field-note" id="reset-form-note">Rick uses your answers to assess fit and contact you. Leave out confidential client or employee details.</p>
+            <p class="reset-field-note" id="reset-form-note">Formspree processes this submission so Rick can respond to your request. Please leave out passwords, financial or health details, and confidential client or employee information. Read the <a href="/privacy/">privacy notice</a>.</p>
+            <label class="contact-permission"><input type="checkbox" name="contact_permission" value="yes" required /><span>I agree to be contacted about this request.</span></label>
             <button class="reset-button" type="submit"><span class="reset-submit-label">Send my application</span></button>
             <p class="reset-form-status sr-only" role="status"></p>
             <p class="reset-form-error" role="alert"></p>
@@ -208,7 +205,7 @@
     </section>
   </main>
   <footer class="reset-footer">
-    <div class="reset-wrap"><p>21-Day Founder Reset</p><div><a href="../#cohorts">Cohorts &amp; 1:1</a><a href="https://saberra.com/">Saberra</a></div></div>
+    <div class="reset-wrap"><p>21-Day Founder Reset</p><div><a href="../#cohorts">Cohorts &amp; 1:1</a><a href="https://saberra.com/">Saberra</a> <a href="/privacy/">Privacy &amp; cookies</a><a href="/terms/">Website &amp; service terms</a><a href="/?inquiry=privacy#contact">Data requests</a></div></div>
   </footer>
 </body>
 </html>
