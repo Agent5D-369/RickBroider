@@ -27,10 +27,6 @@
   document.addEventListener("click", (event) => {
     const link = event.target.closest("[data-reset-track]");
     if (link) track(link.dataset.resetTrack);
-    const sessionOption = event.target.closest("[data-session-option]");
-    if (sessionOption && form.elements.session_option) {
-      form.elements.session_option.value = sessionOption.dataset.sessionOption;
-    }
   });
   form.addEventListener("focusin", () => track("application_start"), { once: true });
 

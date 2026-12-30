@@ -12,7 +12,7 @@
   <link rel="preload" href="../regenerative-founder-lab/instrument-serif.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../regenerative-founder-lab/reset.css?v=2" />
   <link rel="stylesheet" href="sessions.css?v=1" />
-  <script src="../regenerative-founder-lab/application.js?v=4" defer></script>
+  <script src="../regenerative-founder-lab/application.js?v=5" defer></script>
 </head>
 <body class="reset-page sessions">
   <a class="reset-skip" href="#main">Skip to content</a>
@@ -61,22 +61,23 @@
           <h3>One build session</h3>
           <p class="sessions-price">$450 USD <span>· 90 minutes</span></p>
           <p>Pick one problem and work on it with me in a focused live session.</p>
-          <a class="reset-button" href="#request" data-session-option="single" data-reset-track="single_click">Request one session</a>
+          <a class="reset-button" href="https://buy.stripe.com/dRm7sKeJx0aM7uX7JM1sQ00" data-reset-track="single_click">Pay &amp; book one session</a>
         </article>
         <article class="reset-handoff">
           <h3>Four-session pack</h3>
           <p class="sessions-price">$1,600 USD <span>· Four 90-minute sessions</span></p>
-          <p>Build on the same project across four sessions. If you start with one session and upgrade for that project, it counts as the first and your $450 goes toward the pack.</p>
-          <a class="reset-button" href="#request" data-session-option="pack" data-reset-track="pack_click">Request the pack</a>
+          <p>Build on the same project across four sessions. <a class="sessions-inline-link" href="#request">Already paid for one session?</a> Ask me to apply your $450 credit before you buy the pack.</p>
+          <a class="reset-button" href="https://buy.stripe.com/4gM4gygRF2iUcPh6FI1sQ01" data-reset-track="pack_click">Buy the four-session pack</a>
         </article>
       </div>
+      <p class="sessions-booking-note">Pay securely through Stripe, then choose your session time. For the pack, start by booking the first session. We’ll schedule the rest together.</p>
     </section>
 
     <section class="reset-enroll" id="request" aria-labelledby="request-heading">
       <div class="reset-wrap reset-section reset-split reset-application">
         <div>
-          <h2 id="request-heading">Tell me what you want to build.</h2>
-          <p>Choose a session or pack and send me a sentence or two about the work. I’ll email you to confirm timing and payment.</p>
+          <h2 id="request-heading">Need help with booking?</h2>
+          <p>Tell me what you want to work on, or ask for help finding a time after checkout.</p>
           <p>Session fees cover our live work. We can scope any building you need between sessions separately.</p>
         </div>
         <div class="reset-form-panel">
@@ -102,13 +103,13 @@
             <label><span>What would you like to work on?</span><textarea name="project" rows="3" maxlength="1500" required></textarea></label>
             <label><span>Preferred days, times, and time zone (optional)</span><input name="availability" maxlength="180" /></label>
             <p class="reset-field-note" id="reset-form-note">Rick uses these details to reply and arrange your session. Leave out confidential information.</p>
-            <button class="reset-button" type="submit"><span class="reset-submit-label">Send my request</span></button>
+            <button class="reset-button" type="submit"><span class="reset-submit-label">Send my note</span></button>
             <p class="reset-form-status sr-only" role="status"></p>
             <p class="reset-form-error" role="alert"></p>
           </form>
           <div id="reset-confirmation" hidden tabindex="-1">
             <h3>Request received.</h3>
-            <p>Rick will email you to confirm timing and payment. No payment has been taken and no time has been reserved.</p>
+            <p>Rick will reply by email.</p>
           </div>
         </div>
       </div>
