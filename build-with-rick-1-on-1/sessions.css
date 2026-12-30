@@ -25,6 +25,9 @@
 .signature-outcomes-list li:last-child { border-bottom: 1px solid var(--reset-dark-rule); }
 .signature-outcomes-list h3 { font-size: clamp(1.9rem, 3vw, 2.7rem); text-wrap: pretty; }
 .signature-outcomes-list p { margin-top: .35rem; color: var(--reset-dark-muted); }
+.signature-projects { border-bottom: 1px solid var(--reset-rule); }
+.signature-projects .signature-outcomes-list li { border-color: var(--reset-rule); }
+.signature-projects .signature-outcomes-list p { color: var(--reset-muted); }
 .signature-work {
   display: grid;
   grid-template-columns: minmax(0, .93fr) minmax(0, 1.07fr);
@@ -37,6 +40,9 @@
 .signature-work figcaption { margin-top: .45rem; color: var(--reset-muted); font-size: .77rem; }
 .signature-work figcaption a { text-decoration: underline; text-underline-offset: .18em; }
 .signature-work p { max-width: 51ch; }
+.signature-reveals { margin: 1rem 0 0; padding-left: 1.2rem; }
+.signature-reveals li { margin-bottom: .5rem; }
+.signature-reveals li::marker { color: var(--reset-gold); }
 .sessions-options {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
