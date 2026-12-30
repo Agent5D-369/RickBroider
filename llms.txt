@@ -42,7 +42,7 @@ https://rickbroider.com/build-with-rick/
 
 ## Build With Rick 1:1
 
-Learn to work with AI on a real project live with Rick Broider, including what to do when AI drifts, makes things up, or loses context. A 90-minute session is $450 USD. Four 90-minute sessions are $1,600 USD:
+Work live with Rick Broider to build a connected client experience with AI, from the first click through intake, delivery, and follow-up. A 90-minute session is $450 USD. Four 90-minute sessions are $1,600 USD:
 https://rickbroider.com/build-with-rick-1-on-1/
 
 ## Regenerative AI Position

@@ -25,7 +25,8 @@
 .signature-outcomes-list li:last-child { border-bottom: 1px solid var(--reset-dark-rule); }
 .signature-outcomes-list h3 { font-size: clamp(1.9rem, 3vw, 2.7rem); text-wrap: pretty; }
 .signature-outcomes-list p { margin-top: .35rem; color: var(--reset-dark-muted); }
-.signature-projects { border-bottom: 1px solid var(--reset-rule); }
+.signature-projects, .signature-journey { border-bottom: 1px solid var(--reset-rule); }
+.signature-journey .reset-timeline li { grid-template-columns: minmax(0, 1fr); }
 .signature-projects .signature-outcomes-list li { border-color: var(--reset-rule); }
 .signature-projects .signature-outcomes-list p { color: var(--reset-muted); }
 .signature-work {
