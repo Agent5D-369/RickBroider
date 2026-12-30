@@ -2,7 +2,10 @@
   const form = document.getElementById("reset-application");
   const confirmation = document.getElementById("reset-confirmation");
   const status = form.querySelector(".reset-form-status");
+  const error = form.querySelector(".reset-form-error");
   const submit = form.querySelector('button[type="submit"]');
+
+  const submitLabel = submit.querySelector(".reset-submit-label");
 
   const params = new URLSearchParams(location.search);
   for (const key of ["utm_source", "utm_medium", "utm_campaign"]) {
@@ -29,8 +32,9 @@
     event.preventDefault();
     if (submit.disabled) return;
     submit.disabled = true;
-    form.setAttribute("aria-busy", "true");
-    status.textContent = "";
+    submitLabel.textContent = "Sending…";
+    status.textContent = "Sending your application.";
+    error.textContent = "";
     try {
       const response = await fetch(form.action, {
         method: "POST",
@@ -38,7 +42,8 @@
         headers: { Accept: "application/json" },
       });
       if (!response.ok) {
-        status.textContent = response.status === 429
+        status.textContent = "";
+        error.textContent = response.status === 429
           ? "The application form is busy. Wait a moment and try again."
           : "Your application could not be submitted. Check your details and try again.";
         return;
@@ -49,10 +54,11 @@
       confirmation.focus();
       track("application_complete");
     } catch {
-      status.textContent = "We couldn’t confirm receipt. Check your connection and try again.";
+      status.textContent = "";
+      error.textContent = "We couldn’t confirm receipt. Check your connection and try again.";
     } finally {
       submit.disabled = false;
-      form.removeAttribute("aria-busy");
+      submitLabel.textContent = "Send my application";
     }
   });
 })();
