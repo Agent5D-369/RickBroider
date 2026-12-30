@@ -16,7 +16,8 @@
   }
 
   const track = (name) => {
-    const event = "rickbroider_founder_reset_" + name;
+    const cohort = form.dataset.cohort || "founder_reset";
+    const event = "rickbroider_" + cohort + "_" + name;
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({ event });
     if (typeof window.gtag === "function") window.gtag("event", event);

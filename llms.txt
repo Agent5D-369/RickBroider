@@ -35,6 +35,11 @@ https://stopthecollapse.com/
 A 21-day founding cohort for founders with an operating team and a recurring responsibility to hand off. Apply for a fit call before enrollment:
 https://rickbroider.com/regenerative-founder-lab/
 
+## Build With Rick
+
+A four-week founding pilot for early-stage and exited founders to choose one problem, build a first version with AI, and test it with a real user:
+https://rickbroider.com/build-with-rick/
+
 ## Regenerative AI Position
 
 https://rickbroider.com/regenerative-ai/
