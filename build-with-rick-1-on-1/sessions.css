@@ -1,4 +1,42 @@
-.sessions .reset-hero h1 { font-size: clamp(3.1rem, 5.25vw, 5.2rem); }
+/* Hallmark · editorial portrait and workbench feature · P5 H5 E5 S5 R5 V4 */
+.sessions .signature-hero {
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: clamp(2rem, 6vw, 6.5rem);
+  align-items: center;
+}
+.sessions .reset-hero h1 {
+  max-width: 15ch;
+  font-size: clamp(3.4rem, 6.25vw, 6rem);
+  text-wrap: balance;
+}
+.signature-portrait { max-width: 31rem; width: 100%; justify-self: end; }
+.signature-portrait img {
+  aspect-ratio: 1.045;
+  object-position: center 20%;
+}
+.signature-outcomes {
+  background: var(--reset-dark);
+  color: var(--reset-white);
+}
+.signature-outcomes .reset-section { padding-block: clamp(2.75rem, 6vw, 6rem); }
+.signature-outcomes-intro p { color: var(--reset-dark-muted); }
+.signature-outcomes-list { margin: 0; padding: 0; list-style: none; }
+.signature-outcomes-list li { padding-block: .9rem; border-top: 1px solid var(--reset-dark-rule); }
+.signature-outcomes-list li:last-child { border-bottom: 1px solid var(--reset-dark-rule); }
+.signature-outcomes-list h3 { font-size: clamp(1.9rem, 3vw, 2.7rem); text-wrap: pretty; }
+.signature-outcomes-list p { margin-top: .35rem; color: var(--reset-dark-muted); }
+.signature-work {
+  display: grid;
+  grid-template-columns: minmax(0, .93fr) minmax(0, 1.07fr);
+  gap: clamp(1.5rem, 7vw, 7rem);
+  align-items: center;
+  border-bottom: 1px solid var(--reset-rule);
+}
+.signature-work figure { margin: 0; }
+.signature-work img { width: 100%; height: auto; }
+.signature-work figcaption { margin-top: .45rem; color: var(--reset-muted); font-size: .77rem; }
+.signature-work figcaption a { text-decoration: underline; text-underline-offset: .18em; }
+.signature-work p { max-width: 51ch; }
 .sessions-options {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -13,6 +51,10 @@
 .sessions .sessions-booking-note { margin-top: 1.1rem; color: var(--reset-muted); }
 .sessions-inline-link { text-decoration: underline; text-underline-offset: .18em; }
 @media (max-width: 760px) {
-  .sessions .reset-hero h1 { font-size: clamp(3rem, 9.5vw, 4.5rem); }
+  .sessions .signature-hero, .signature-work { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .sessions .reset-hero h1 { font-size: clamp(3.25rem, 11vw, 5rem); }
+  .signature-portrait { justify-self: start; }
+  .signature-portrait img { aspect-ratio: 1.35; object-position: center 18%; }
+  .signature-work figure { order: 2; }
   .sessions-options { grid-template-columns: minmax(0, 1fr); }
 }
