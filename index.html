@@ -23,7 +23,7 @@
   <meta name="twitter:description" content="Rick Broider helps founders and teams build with AI, hand off work that keeps coming back to them, and run what they build." />
   <meta name="twitter:image" content="https://rickbroider.com/assets/share-home.jpg" />
   <meta name="twitter:image:alt" content="Rick Broider beside the words Build with AI. Keep people in control." />
-  <link rel="stylesheet" href="styles.css?v=20261230-team" />
+  <link rel="stylesheet" href="styles.css?v=20261230-privacy" />
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -266,8 +266,8 @@
         <input type="hidden" name="_next" value="https://rickbroider.com/thanks/" />
         <input class="honey" type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
         <div class="form-grid">
-          <label><span>Name</span><input name="name" type="text" autocomplete="name" required /></label>
-          <label><span>Email</span><input name="email" type="email" autocomplete="email" required /></label>
+          <label><span>Name</span><input name="name" type="text" autocomplete="name" maxlength="120" required /></label>
+          <label><span>Email</span><input name="email" type="email" autocomplete="email" maxlength="254" required /></label>
         </div>
         <label>
           <span>What are you exploring?</span>
@@ -278,11 +278,15 @@
             <option value="Saberra">Saberra / Regenerative AI</option>
             <option value="Podcast / Speaking">Podcast / Speaking</option>
             <option value="Partnership">Partnership / Collaboration</option>
+            <option value="Privacy or data request">Privacy or data request</option>
             <option value="Other">Other</option>
           </select>
         </label>
-        <label><span>What feels stuck, incoherent, or ready to become real?</span><textarea name="what_feels_incoherent" rows="6" required></textarea></label>
+        <label><span>What feels stuck, incoherent, or ready to become real?</span><textarea name="what_feels_incoherent" rows="6" maxlength="1800" required></textarea></label>
+        <p class="contact-disclosure">Formspree processes this submission so Rick can respond to your request. Please leave out passwords, financial or health details, and confidential client or employee information. Read the <a href="/privacy/">privacy notice</a>.</p>
+        <label class="contact-permission"><input type="checkbox" name="contact_permission" value="yes" required /><span>I agree to be contacted about this request.</span></label>
         <button class="button primary" type="submit" data-track="contact_form_submit">Send inquiry <span>→</span></button>
+        <p id="contact-status" role="alert"></p>
       </form>
     </section>
   </main>
@@ -290,7 +294,7 @@
   <footer class="site-footer">
     <p>Rick Broider · Regenerative Systems Architect · Regenerative AI Advocate</p>
     <p><a href="https://quicklaunchconsulting.com/">QuickLaunch</a> · <a href="https://saberra.com/">Saberra</a> · <a href="https://iwasready.com/">I Was Ready</a> · <a href="https://stopthecollapse.com/">Stop the Collapse</a></p>
-  </footer>
+  <p class="legal-links"><a href="/privacy/">Privacy &amp; cookies</a> · <a href="/terms/">Website &amp; service terms</a> · <a href="/?inquiry=privacy#contact">Data requests</a></p></footer>
 
   <script>
     (() => {
@@ -298,22 +302,15 @@
       if (inquiryType && !inquiryType.value && new URLSearchParams(window.location.search).get("inquiry") === "team-ai-setup") {
         inquiryType.value = "Team AI Setup & Training";
       }
-      const send = (name, details = {}) => {
-        const eventName = "rickbroider_" + name;
-        window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({ event: eventName, ...details });
-        if (typeof window.gtag === "function") window.gtag("event", eventName, details);
-      };
-      document.addEventListener("click", (event) => {
-        const target = event.target.closest("[data-track]");
-        if (!target) return;
-        send(target.dataset.track, { label: target.textContent.trim(), href: target.href || "" });
-      });
+      if (inquiryType && !inquiryType.value && new URLSearchParams(window.location.search).get("inquiry") === "privacy") inquiryType.value = "Privacy or data request";
       document.addEventListener("submit", async (event) => {
         if (!event.target.matches(".contact-form")) return;
         event.preventDefault();
         const form = event.target;
         const button = form.querySelector("button[type='submit']");
+        if (button?.disabled) return;
+        const status = document.getElementById("contact-status");
+        if (status) status.textContent = "";
         if (button) button.disabled = true;
         try {
           const response = await fetch(form.action, { method: form.method, body: new FormData(form), headers: { Accept: "application/json" } });
@@ -322,7 +319,8 @@
             return;
           }
         } catch (error) {}
-        form.submit();
+        if (status) status.textContent = "We could not confirm receipt. Check your connection before trying again.";
+        if (button) button.disabled = false;
       });
     })();
   </script>
