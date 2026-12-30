@@ -1983,7 +1983,7 @@ p {
 .signature-offer h2 { margin-top: .45rem; text-wrap: balance; }
 .signature-offer p:not(.section-kicker) { max-width: 47ch; }
 .signature-offer .button { margin-top: .45rem; }
-.signature-offer img { width: 100%; aspect-ratio: 1.14; object-fit: cover; object-position: center 20%; }
+.signature-offer img { width: 100%; height: auto; aspect-ratio: 1.14; object-fit: cover; object-position: center 20%; }
 .cohort-options-heading { margin: 2.3rem 0 .85rem; font-size: clamp(1.35rem, 2.6vw, 2rem); }
 .cohort-options { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
 .cohort-options .door-card { min-height:0; }
