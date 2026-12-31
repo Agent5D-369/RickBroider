@@ -49,10 +49,13 @@
     ]
   }
   </script>
+<style>
+.compliance-skip{position:fixed;top:0;left:0;transform:translateY(-200%);z-index:10000;background:#fff;color:#0b1320;padding:1rem}.compliance-skip:focus{transform:none}:focus-visible{outline:3px solid #bb964b;outline-offset:4px}
+</style>
 </head>
-<body>
+<body><a class="compliance-skip" href="#main-content">Skip to main content</a>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Rick Broider home">
+    <a class="brand" href="#top">
       <span class="brand-mark" aria-hidden="true"></span>
       <span class="brand-text"><span>Rick Broider</span><span>Regenerative Systems + AI</span></span>
     </a>
@@ -65,7 +68,7 @@
     <a class="header-action" href="#start">Start here</a>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero hero-regenerative" id="top" aria-labelledby="hero-title">
       <div class="hero-background" aria-hidden="true"></div>
       <div class="hero-inner">
@@ -138,21 +141,21 @@
         <p>RickBroider.com is the trust layer. These are the three primary ways into the work.</p>
       </div>
       <div class="three-door-grid">
-        <a class="door-card" href="https://quicklaunchconsulting.com/" aria-label="Explore QuickLaunch Consulting">
+        <a class="door-card" href="https://quicklaunchconsulting.com/">
           <div class="door-logo"><img src="assets/brand-quicklaunch.png" alt="QuickLaunch Consulting" loading="lazy" /></div>
           <p class="project-type">Build the System</p>
           <h3>QuickLaunch Consulting</h3>
           <p>For founders whose vision has outgrown the systems holding it. Move from purpose to proof to operating architecture to market expansion.</p>
           <span>Explore QuickLaunch <b>→</b></span>
         </a>
-        <a class="door-card door-card-featured" href="https://saberra.com/" aria-label="Explore Saberra">
+        <a class="door-card door-card-featured" href="https://saberra.com/">
           <div class="door-logo"><img src="assets/brand-saberra.svg" alt="Saberra" loading="lazy" /></div>
           <p class="project-type">Regenerate the Intelligence Layer</p>
           <h3>Saberra</h3>
           <p>AI built to strengthen the organization around it: shared memory, distributed responsibility, human review, continuity, and sovereign judgment.</p>
           <span>Meet Saberra <b>→</b></span>
         </a>
-        <a class="door-card" href="https://iwasready.com/" aria-label="Listen to Bridging Earth and Kanaria">
+        <a class="door-card" href="https://iwasready.com/">
           <div class="door-logo"><img src="assets/brand-iwasready.svg" alt="I Was Ready" loading="lazy" /></div>
           <p class="project-type">Remember the Larger Story</p>
           <h3>Bridging Earth &amp; Kanaria</h3>
@@ -264,7 +267,7 @@
       <form class="contact-form" action="https://formspree.io/f/xgoqppgd" method="POST">
         <input type="hidden" name="_subject" value="New RickBroider.com inquiry" />
         <input type="hidden" name="_next" value="https://rickbroider.com/thanks/" />
-        <input class="honey" type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
+        <input class="honey" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-label="Leave this field empty" />
         <div class="form-grid">
           <label><span>Name</span><input name="name" type="text" autocomplete="name" maxlength="120" required /></label>
           <label><span>Email</span><input name="email" type="email" autocomplete="email" maxlength="254" required /></label>
